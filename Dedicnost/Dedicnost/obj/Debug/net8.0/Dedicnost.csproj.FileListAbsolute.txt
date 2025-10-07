@@ -1,0 +1,15 @@
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Dedicnost\Dedicnost\bin\Debug\net8.0\Dedicnost.exe
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Dedicnost\Dedicnost\bin\Debug\net8.0\Dedicnost.deps.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Dedicnost\Dedicnost\bin\Debug\net8.0\Dedicnost.runtimeconfig.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Dedicnost\Dedicnost\bin\Debug\net8.0\Dedicnost.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Dedicnost\Dedicnost\bin\Debug\net8.0\Dedicnost.pdb
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Dedicnost\Dedicnost\obj\Debug\net8.0\Dedicnost.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Dedicnost\Dedicnost\obj\Debug\net8.0\Dedicnost.AssemblyInfoInputs.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Dedicnost\Dedicnost\obj\Debug\net8.0\Dedicnost.AssemblyInfo.cs
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Dedicnost\Dedicnost\obj\Debug\net8.0\Dedicnost.csproj.CoreCompileInputs.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Dedicnost\Dedicnost\obj\Debug\net8.0\Dedicnost.sourcelink.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Dedicnost\Dedicnost\obj\Debug\net8.0\Dedicnost.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Dedicnost\Dedicnost\obj\Debug\net8.0\refint\Dedicnost.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Dedicnost\Dedicnost\obj\Debug\net8.0\Dedicnost.pdb
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Dedicnost\Dedicnost\obj\Debug\net8.0\Dedicnost.genruntimeconfig.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Dedicnost\Dedicnost\obj\Debug\net8.0\ref\Dedicnost.dll

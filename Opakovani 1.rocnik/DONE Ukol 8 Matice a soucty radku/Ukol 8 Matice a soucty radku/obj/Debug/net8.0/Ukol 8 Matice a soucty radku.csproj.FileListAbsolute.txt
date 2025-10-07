@@ -1,0 +1,15 @@
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 8 Matice a soucty radku\Ukol 8 Matice a soucty radku\bin\Debug\net8.0\Ukol 8 Matice a soucty radku.exe
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 8 Matice a soucty radku\Ukol 8 Matice a soucty radku\bin\Debug\net8.0\Ukol 8 Matice a soucty radku.deps.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 8 Matice a soucty radku\Ukol 8 Matice a soucty radku\bin\Debug\net8.0\Ukol 8 Matice a soucty radku.runtimeconfig.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 8 Matice a soucty radku\Ukol 8 Matice a soucty radku\bin\Debug\net8.0\Ukol 8 Matice a soucty radku.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 8 Matice a soucty radku\Ukol 8 Matice a soucty radku\bin\Debug\net8.0\Ukol 8 Matice a soucty radku.pdb
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 8 Matice a soucty radku\Ukol 8 Matice a soucty radku\obj\Debug\net8.0\Ukol 8 Matice a soucty radku.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 8 Matice a soucty radku\Ukol 8 Matice a soucty radku\obj\Debug\net8.0\Ukol 8 Matice a soucty radku.AssemblyInfoInputs.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 8 Matice a soucty radku\Ukol 8 Matice a soucty radku\obj\Debug\net8.0\Ukol 8 Matice a soucty radku.AssemblyInfo.cs
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 8 Matice a soucty radku\Ukol 8 Matice a soucty radku\obj\Debug\net8.0\Ukol 8 Matice a soucty radku.csproj.CoreCompileInputs.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 8 Matice a soucty radku\Ukol 8 Matice a soucty radku\obj\Debug\net8.0\Ukol 8 Matice a soucty radku.sourcelink.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 8 Matice a soucty radku\Ukol 8 Matice a soucty radku\obj\Debug\net8.0\Ukol 8 Matice a soucty radku.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 8 Matice a soucty radku\Ukol 8 Matice a soucty radku\obj\Debug\net8.0\refint\Ukol 8 Matice a soucty radku.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 8 Matice a soucty radku\Ukol 8 Matice a soucty radku\obj\Debug\net8.0\Ukol 8 Matice a soucty radku.pdb
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 8 Matice a soucty radku\Ukol 8 Matice a soucty radku\obj\Debug\net8.0\Ukol 8 Matice a soucty radku.genruntimeconfig.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 8 Matice a soucty radku\Ukol 8 Matice a soucty radku\obj\Debug\net8.0\ref\Ukol 8 Matice a soucty radku.dll

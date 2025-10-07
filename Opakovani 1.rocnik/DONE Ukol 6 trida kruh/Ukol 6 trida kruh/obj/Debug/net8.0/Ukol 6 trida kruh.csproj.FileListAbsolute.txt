@@ -1,0 +1,15 @@
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 6 trida kruh\Ukol 6 trida kruh\bin\Debug\net8.0\Ukol 6 trida kruh.exe
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 6 trida kruh\Ukol 6 trida kruh\bin\Debug\net8.0\Ukol 6 trida kruh.deps.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 6 trida kruh\Ukol 6 trida kruh\bin\Debug\net8.0\Ukol 6 trida kruh.runtimeconfig.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 6 trida kruh\Ukol 6 trida kruh\bin\Debug\net8.0\Ukol 6 trida kruh.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 6 trida kruh\Ukol 6 trida kruh\bin\Debug\net8.0\Ukol 6 trida kruh.pdb
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 6 trida kruh\Ukol 6 trida kruh\obj\Debug\net8.0\Ukol 6 trida kruh.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 6 trida kruh\Ukol 6 trida kruh\obj\Debug\net8.0\Ukol 6 trida kruh.AssemblyInfoInputs.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 6 trida kruh\Ukol 6 trida kruh\obj\Debug\net8.0\Ukol 6 trida kruh.AssemblyInfo.cs
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 6 trida kruh\Ukol 6 trida kruh\obj\Debug\net8.0\Ukol 6 trida kruh.csproj.CoreCompileInputs.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 6 trida kruh\Ukol 6 trida kruh\obj\Debug\net8.0\Ukol 6 trida kruh.sourcelink.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 6 trida kruh\Ukol 6 trida kruh\obj\Debug\net8.0\Ukol 6 trida kruh.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 6 trida kruh\Ukol 6 trida kruh\obj\Debug\net8.0\refint\Ukol 6 trida kruh.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 6 trida kruh\Ukol 6 trida kruh\obj\Debug\net8.0\Ukol 6 trida kruh.pdb
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 6 trida kruh\Ukol 6 trida kruh\obj\Debug\net8.0\Ukol 6 trida kruh.genruntimeconfig.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 6 trida kruh\Ukol 6 trida kruh\obj\Debug\net8.0\ref\Ukol 6 trida kruh.dll

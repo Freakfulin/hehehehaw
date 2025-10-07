@@ -1,0 +1,15 @@
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 9 slovni analliza\Ukol 9 slovni analliza\bin\Debug\net8.0\Ukol 9 slovni analliza.exe
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 9 slovni analliza\Ukol 9 slovni analliza\bin\Debug\net8.0\Ukol 9 slovni analliza.deps.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 9 slovni analliza\Ukol 9 slovni analliza\bin\Debug\net8.0\Ukol 9 slovni analliza.runtimeconfig.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 9 slovni analliza\Ukol 9 slovni analliza\bin\Debug\net8.0\Ukol 9 slovni analliza.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 9 slovni analliza\Ukol 9 slovni analliza\bin\Debug\net8.0\Ukol 9 slovni analliza.pdb
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 9 slovni analliza\Ukol 9 slovni analliza\obj\Debug\net8.0\Ukol 9 slovni analliza.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 9 slovni analliza\Ukol 9 slovni analliza\obj\Debug\net8.0\Ukol 9 slovni analliza.AssemblyInfoInputs.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 9 slovni analliza\Ukol 9 slovni analliza\obj\Debug\net8.0\Ukol 9 slovni analliza.AssemblyInfo.cs
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 9 slovni analliza\Ukol 9 slovni analliza\obj\Debug\net8.0\Ukol 9 slovni analliza.csproj.CoreCompileInputs.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 9 slovni analliza\Ukol 9 slovni analliza\obj\Debug\net8.0\Ukol 9 slovni analliza.sourcelink.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 9 slovni analliza\Ukol 9 slovni analliza\obj\Debug\net8.0\Ukol 9 slovni analliza.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 9 slovni analliza\Ukol 9 slovni analliza\obj\Debug\net8.0\refint\Ukol 9 slovni analliza.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 9 slovni analliza\Ukol 9 slovni analliza\obj\Debug\net8.0\Ukol 9 slovni analliza.pdb
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 9 slovni analliza\Ukol 9 slovni analliza\obj\Debug\net8.0\Ukol 9 slovni analliza.genruntimeconfig.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 9 slovni analliza\Ukol 9 slovni analliza\obj\Debug\net8.0\ref\Ukol 9 slovni analliza.dll

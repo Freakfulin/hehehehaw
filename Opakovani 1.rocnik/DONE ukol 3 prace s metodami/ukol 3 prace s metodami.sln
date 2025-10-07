@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ukol 3 prace s metodami", "ukol 3 prace s metodami\ukol 3 prace s metodami.csproj", "{70F6FAD2-D47C-4C07-8BFE-965315AF8890}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{70F6FAD2-D47C-4C07-8BFE-965315AF8890}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{70F6FAD2-D47C-4C07-8BFE-965315AF8890}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{70F6FAD2-D47C-4C07-8BFE-965315AF8890}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{70F6FAD2-D47C-4C07-8BFE-965315AF8890}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1B5C4A3D-5CAE-48A4-BB67-9576C865810D}
+	EndGlobalSection
+EndGlobal

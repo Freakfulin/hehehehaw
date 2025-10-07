@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\filip\\Desktop\\programovani\\wolf_filip_mnoukani\\2.rocnik\\Opakovani 1.rocnik\\Ukol 9 slovni analliza\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C6B38C6-EE46-41D9-9161-ED2DC24267B0}|Ukol 9 slovni analliza\\Ukol 9 slovni analliza.csproj|c:\\users\\filip\\desktop\\programovani\\wolf_filip_mnoukani\\2.rocnik\\opakovani 1.rocnik\\ukol 9 slovni analliza\\ukol 9 slovni analliza\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C6B38C6-EE46-41D9-9161-ED2DC24267B0}|Ukol 9 slovni analliza\\Ukol 9 slovni analliza.csproj|solutionrelative:ukol 9 slovni analliza\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\filip\\Desktop\\programovani\\wolf_filip_mnoukani\\2.rocnik\\Opakovani 1.rocnik\\Ukol 9 slovni analliza\\Ukol 9 slovni analliza\\Program.cs",
+              "RelativeDocumentMoniker": "Ukol 9 slovni analliza\\Program.cs",
+              "ToolTip": "C:\\Users\\filip\\Desktop\\programovani\\wolf_filip_mnoukani\\2.rocnik\\Opakovani 1.rocnik\\Ukol 9 slovni analliza\\Ukol 9 slovni analliza\\Program.cs",
+              "RelativeToolTip": "Ukol 9 slovni analliza\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T07:33:51.846Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

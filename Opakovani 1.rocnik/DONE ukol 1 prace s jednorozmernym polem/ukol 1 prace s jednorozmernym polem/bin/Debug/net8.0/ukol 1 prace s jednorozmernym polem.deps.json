@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ukol 1 prace s jednorozmernym polem/1.0.0": {
+        "runtime": {
+          "ukol 1 prace s jednorozmernym polem.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ukol 1 prace s jednorozmernym polem/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

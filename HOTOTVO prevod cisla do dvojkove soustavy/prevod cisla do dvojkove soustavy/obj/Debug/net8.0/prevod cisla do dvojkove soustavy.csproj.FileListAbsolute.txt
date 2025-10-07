@@ -1,0 +1,15 @@
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\prevod cisla do dvojkove soustavy\prevod cisla do dvojkove soustavy\bin\Debug\net8.0\prevod cisla do dvojkove soustavy.exe
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\prevod cisla do dvojkove soustavy\prevod cisla do dvojkove soustavy\bin\Debug\net8.0\prevod cisla do dvojkove soustavy.deps.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\prevod cisla do dvojkove soustavy\prevod cisla do dvojkove soustavy\bin\Debug\net8.0\prevod cisla do dvojkove soustavy.runtimeconfig.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\prevod cisla do dvojkove soustavy\prevod cisla do dvojkove soustavy\bin\Debug\net8.0\prevod cisla do dvojkove soustavy.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\prevod cisla do dvojkove soustavy\prevod cisla do dvojkove soustavy\bin\Debug\net8.0\prevod cisla do dvojkove soustavy.pdb
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\prevod cisla do dvojkove soustavy\prevod cisla do dvojkove soustavy\obj\Debug\net8.0\prevod cisla do dvojkove soustavy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\prevod cisla do dvojkove soustavy\prevod cisla do dvojkove soustavy\obj\Debug\net8.0\prevod cisla do dvojkove soustavy.AssemblyInfoInputs.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\prevod cisla do dvojkove soustavy\prevod cisla do dvojkove soustavy\obj\Debug\net8.0\prevod cisla do dvojkove soustavy.AssemblyInfo.cs
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\prevod cisla do dvojkove soustavy\prevod cisla do dvojkove soustavy\obj\Debug\net8.0\prevod cisla do dvojkove soustavy.csproj.CoreCompileInputs.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\prevod cisla do dvojkove soustavy\prevod cisla do dvojkove soustavy\obj\Debug\net8.0\prevod cisla do dvojkove soustavy.sourcelink.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\prevod cisla do dvojkove soustavy\prevod cisla do dvojkove soustavy\obj\Debug\net8.0\prevod cisla do dvojkove soustavy.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\prevod cisla do dvojkove soustavy\prevod cisla do dvojkove soustavy\obj\Debug\net8.0\refint\prevod cisla do dvojkove soustavy.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\prevod cisla do dvojkove soustavy\prevod cisla do dvojkove soustavy\obj\Debug\net8.0\prevod cisla do dvojkove soustavy.pdb
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\prevod cisla do dvojkove soustavy\prevod cisla do dvojkove soustavy\obj\Debug\net8.0\prevod cisla do dvojkove soustavy.genruntimeconfig.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\prevod cisla do dvojkove soustavy\prevod cisla do dvojkove soustavy\obj\Debug\net8.0\ref\prevod cisla do dvojkove soustavy.dll

@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\filip\\Desktop\\programovani\\wolf_filip_mnoukani\\2.rocnik\\Opakovani 1.rocnik\\DONE Ukol 6 trida kruh\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{506BDACD-B30A-41F8-9A3A-AFC1E2526BD4}|Ukol 6 trida kruh\\Ukol 6 trida kruh.csproj|c:\\users\\filip\\desktop\\programovani\\wolf_filip_mnoukani\\2.rocnik\\opakovani 1.rocnik\\done ukol 6 trida kruh\\ukol 6 trida kruh\\kruh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{506BDACD-B30A-41F8-9A3A-AFC1E2526BD4}|Ukol 6 trida kruh\\Ukol 6 trida kruh.csproj|solutionrelative:ukol 6 trida kruh\\kruh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{506BDACD-B30A-41F8-9A3A-AFC1E2526BD4}|Ukol 6 trida kruh\\Ukol 6 trida kruh.csproj|c:\\users\\filip\\desktop\\programovani\\wolf_filip_mnoukani\\2.rocnik\\opakovani 1.rocnik\\done ukol 6 trida kruh\\ukol 6 trida kruh\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{506BDACD-B30A-41F8-9A3A-AFC1E2526BD4}|Ukol 6 trida kruh\\Ukol 6 trida kruh.csproj|solutionrelative:ukol 6 trida kruh\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Kruh.cs",
+              "DocumentMoniker": "C:\\Users\\filip\\Desktop\\programovani\\wolf_filip_mnoukani\\2.rocnik\\Opakovani 1.rocnik\\DONE Ukol 6 trida kruh\\Ukol 6 trida kruh\\Kruh.cs",
+              "RelativeDocumentMoniker": "Ukol 6 trida kruh\\Kruh.cs",
+              "ToolTip": "C:\\Users\\filip\\Desktop\\programovani\\wolf_filip_mnoukani\\2.rocnik\\Opakovani 1.rocnik\\DONE Ukol 6 trida kruh\\Ukol 6 trida kruh\\Kruh.cs",
+              "RelativeToolTip": "Ukol 6 trida kruh\\Kruh.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T06:59:30.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\filip\\Desktop\\programovani\\wolf_filip_mnoukani\\2.rocnik\\Opakovani 1.rocnik\\DONE Ukol 6 trida kruh\\Ukol 6 trida kruh\\Program.cs",
+              "RelativeDocumentMoniker": "Ukol 6 trida kruh\\Program.cs",
+              "ToolTip": "C:\\Users\\filip\\Desktop\\programovani\\wolf_filip_mnoukani\\2.rocnik\\Opakovani 1.rocnik\\DONE Ukol 6 trida kruh\\Ukol 6 trida kruh\\Program.cs",
+              "RelativeToolTip": "Ukol 6 trida kruh\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T06:59:18.627Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

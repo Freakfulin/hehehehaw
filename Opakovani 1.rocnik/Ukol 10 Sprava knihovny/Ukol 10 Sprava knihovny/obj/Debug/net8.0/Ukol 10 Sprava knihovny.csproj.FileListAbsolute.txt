@@ -1,0 +1,15 @@
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 10 Sprava knihovny\Ukol 10 Sprava knihovny\bin\Debug\net8.0\Ukol 10 Sprava knihovny.exe
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 10 Sprava knihovny\Ukol 10 Sprava knihovny\bin\Debug\net8.0\Ukol 10 Sprava knihovny.deps.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 10 Sprava knihovny\Ukol 10 Sprava knihovny\bin\Debug\net8.0\Ukol 10 Sprava knihovny.runtimeconfig.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 10 Sprava knihovny\Ukol 10 Sprava knihovny\bin\Debug\net8.0\Ukol 10 Sprava knihovny.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 10 Sprava knihovny\Ukol 10 Sprava knihovny\bin\Debug\net8.0\Ukol 10 Sprava knihovny.pdb
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 10 Sprava knihovny\Ukol 10 Sprava knihovny\obj\Debug\net8.0\Ukol 10 Sprava knihovny.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 10 Sprava knihovny\Ukol 10 Sprava knihovny\obj\Debug\net8.0\Ukol 10 Sprava knihovny.AssemblyInfoInputs.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 10 Sprava knihovny\Ukol 10 Sprava knihovny\obj\Debug\net8.0\Ukol 10 Sprava knihovny.AssemblyInfo.cs
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 10 Sprava knihovny\Ukol 10 Sprava knihovny\obj\Debug\net8.0\Ukol 10 Sprava knihovny.csproj.CoreCompileInputs.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 10 Sprava knihovny\Ukol 10 Sprava knihovny\obj\Debug\net8.0\Ukol 10 Sprava knihovny.sourcelink.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 10 Sprava knihovny\Ukol 10 Sprava knihovny\obj\Debug\net8.0\Ukol 10 Sprava knihovny.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 10 Sprava knihovny\Ukol 10 Sprava knihovny\obj\Debug\net8.0\refint\Ukol 10 Sprava knihovny.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 10 Sprava knihovny\Ukol 10 Sprava knihovny\obj\Debug\net8.0\Ukol 10 Sprava knihovny.pdb
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 10 Sprava knihovny\Ukol 10 Sprava knihovny\obj\Debug\net8.0\Ukol 10 Sprava knihovny.genruntimeconfig.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 10 Sprava knihovny\Ukol 10 Sprava knihovny\obj\Debug\net8.0\ref\Ukol 10 Sprava knihovny.dll

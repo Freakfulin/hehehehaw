@@ -1,0 +1,15 @@
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 5 pouziti Dictionary\Ukol 5 pouziti Dictionary\bin\Debug\net8.0\Ukol 5 pouziti Dictionary.exe
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 5 pouziti Dictionary\Ukol 5 pouziti Dictionary\bin\Debug\net8.0\Ukol 5 pouziti Dictionary.deps.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 5 pouziti Dictionary\Ukol 5 pouziti Dictionary\bin\Debug\net8.0\Ukol 5 pouziti Dictionary.runtimeconfig.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 5 pouziti Dictionary\Ukol 5 pouziti Dictionary\bin\Debug\net8.0\Ukol 5 pouziti Dictionary.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 5 pouziti Dictionary\Ukol 5 pouziti Dictionary\bin\Debug\net8.0\Ukol 5 pouziti Dictionary.pdb
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 5 pouziti Dictionary\Ukol 5 pouziti Dictionary\obj\Debug\net8.0\Ukol 5 pouziti Dictionary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 5 pouziti Dictionary\Ukol 5 pouziti Dictionary\obj\Debug\net8.0\Ukol 5 pouziti Dictionary.AssemblyInfoInputs.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 5 pouziti Dictionary\Ukol 5 pouziti Dictionary\obj\Debug\net8.0\Ukol 5 pouziti Dictionary.AssemblyInfo.cs
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 5 pouziti Dictionary\Ukol 5 pouziti Dictionary\obj\Debug\net8.0\Ukol 5 pouziti Dictionary.csproj.CoreCompileInputs.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 5 pouziti Dictionary\Ukol 5 pouziti Dictionary\obj\Debug\net8.0\Ukol 5 pouziti Dictionary.sourcelink.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 5 pouziti Dictionary\Ukol 5 pouziti Dictionary\obj\Debug\net8.0\Ukol 5 pouziti Dictionary.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 5 pouziti Dictionary\Ukol 5 pouziti Dictionary\obj\Debug\net8.0\refint\Ukol 5 pouziti Dictionary.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 5 pouziti Dictionary\Ukol 5 pouziti Dictionary\obj\Debug\net8.0\Ukol 5 pouziti Dictionary.pdb
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 5 pouziti Dictionary\Ukol 5 pouziti Dictionary\obj\Debug\net8.0\Ukol 5 pouziti Dictionary.genruntimeconfig.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 5 pouziti Dictionary\Ukol 5 pouziti Dictionary\obj\Debug\net8.0\ref\Ukol 5 pouziti Dictionary.dll

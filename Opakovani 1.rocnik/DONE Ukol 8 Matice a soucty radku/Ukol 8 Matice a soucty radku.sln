@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ukol 8 Matice a soucty radku", "Ukol 8 Matice a soucty radku\Ukol 8 Matice a soucty radku.csproj", "{60C9F2BF-2F78-4EDB-A8DB-77B579713663}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{60C9F2BF-2F78-4EDB-A8DB-77B579713663}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60C9F2BF-2F78-4EDB-A8DB-77B579713663}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60C9F2BF-2F78-4EDB-A8DB-77B579713663}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60C9F2BF-2F78-4EDB-A8DB-77B579713663}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8349418A-42A8-4614-B81D-1D046AA57102}
+	EndGlobalSection
+EndGlobal

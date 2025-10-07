@@ -1,0 +1,30 @@
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 7 Auto garaz\Ukol 7 Auto garaz\bin\Debug\net8.0\Ukol 7 Auto garaz.exe
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 7 Auto garaz\Ukol 7 Auto garaz\bin\Debug\net8.0\Ukol 7 Auto garaz.deps.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 7 Auto garaz\Ukol 7 Auto garaz\bin\Debug\net8.0\Ukol 7 Auto garaz.runtimeconfig.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 7 Auto garaz\Ukol 7 Auto garaz\bin\Debug\net8.0\Ukol 7 Auto garaz.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 7 Auto garaz\Ukol 7 Auto garaz\bin\Debug\net8.0\Ukol 7 Auto garaz.pdb
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 7 Auto garaz\Ukol 7 Auto garaz\obj\Debug\net8.0\Ukol 7 Auto garaz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 7 Auto garaz\Ukol 7 Auto garaz\obj\Debug\net8.0\Ukol 7 Auto garaz.AssemblyInfoInputs.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 7 Auto garaz\Ukol 7 Auto garaz\obj\Debug\net8.0\Ukol 7 Auto garaz.AssemblyInfo.cs
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 7 Auto garaz\Ukol 7 Auto garaz\obj\Debug\net8.0\Ukol 7 Auto garaz.csproj.CoreCompileInputs.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 7 Auto garaz\Ukol 7 Auto garaz\obj\Debug\net8.0\Ukol 7 Auto garaz.sourcelink.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 7 Auto garaz\Ukol 7 Auto garaz\obj\Debug\net8.0\Ukol 7 Auto garaz.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 7 Auto garaz\Ukol 7 Auto garaz\obj\Debug\net8.0\refint\Ukol 7 Auto garaz.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 7 Auto garaz\Ukol 7 Auto garaz\obj\Debug\net8.0\Ukol 7 Auto garaz.pdb
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 7 Auto garaz\Ukol 7 Auto garaz\obj\Debug\net8.0\Ukol 7 Auto garaz.genruntimeconfig.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 7 Auto garaz\Ukol 7 Auto garaz\obj\Debug\net8.0\ref\Ukol 7 Auto garaz.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 7 Auto garaz\Ukol 7 Auto garaz\bin\Debug\net8.0\Ukol 7 Auto garaz.exe
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 7 Auto garaz\Ukol 7 Auto garaz\bin\Debug\net8.0\Ukol 7 Auto garaz.deps.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 7 Auto garaz\Ukol 7 Auto garaz\bin\Debug\net8.0\Ukol 7 Auto garaz.runtimeconfig.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 7 Auto garaz\Ukol 7 Auto garaz\bin\Debug\net8.0\Ukol 7 Auto garaz.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 7 Auto garaz\Ukol 7 Auto garaz\bin\Debug\net8.0\Ukol 7 Auto garaz.pdb
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 7 Auto garaz\Ukol 7 Auto garaz\obj\Debug\net8.0\Ukol 7 Auto garaz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 7 Auto garaz\Ukol 7 Auto garaz\obj\Debug\net8.0\Ukol 7 Auto garaz.AssemblyInfoInputs.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 7 Auto garaz\Ukol 7 Auto garaz\obj\Debug\net8.0\Ukol 7 Auto garaz.AssemblyInfo.cs
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 7 Auto garaz\Ukol 7 Auto garaz\obj\Debug\net8.0\Ukol 7 Auto garaz.csproj.CoreCompileInputs.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 7 Auto garaz\Ukol 7 Auto garaz\obj\Debug\net8.0\Ukol 7 Auto garaz.sourcelink.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 7 Auto garaz\Ukol 7 Auto garaz\obj\Debug\net8.0\Ukol 7 Auto garaz.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 7 Auto garaz\Ukol 7 Auto garaz\obj\Debug\net8.0\refint\Ukol 7 Auto garaz.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 7 Auto garaz\Ukol 7 Auto garaz\obj\Debug\net8.0\Ukol 7 Auto garaz.pdb
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 7 Auto garaz\Ukol 7 Auto garaz\obj\Debug\net8.0\Ukol 7 Auto garaz.genruntimeconfig.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 7 Auto garaz\Ukol 7 Auto garaz\obj\Debug\net8.0\ref\Ukol 7 Auto garaz.dll

@@ -1,0 +1,30 @@
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 2 matice\Ukol 2 matice\bin\Debug\net8.0\Ukol 2 matice.exe
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 2 matice\Ukol 2 matice\bin\Debug\net8.0\Ukol 2 matice.deps.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 2 matice\Ukol 2 matice\bin\Debug\net8.0\Ukol 2 matice.runtimeconfig.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 2 matice\Ukol 2 matice\bin\Debug\net8.0\Ukol 2 matice.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 2 matice\Ukol 2 matice\bin\Debug\net8.0\Ukol 2 matice.pdb
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 2 matice\Ukol 2 matice\obj\Debug\net8.0\Ukol 2 matice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 2 matice\Ukol 2 matice\obj\Debug\net8.0\Ukol 2 matice.AssemblyInfoInputs.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 2 matice\Ukol 2 matice\obj\Debug\net8.0\Ukol 2 matice.AssemblyInfo.cs
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 2 matice\Ukol 2 matice\obj\Debug\net8.0\Ukol 2 matice.csproj.CoreCompileInputs.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 2 matice\Ukol 2 matice\obj\Debug\net8.0\Ukol 2 matice.sourcelink.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 2 matice\Ukol 2 matice\obj\Debug\net8.0\Ukol 2 matice.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 2 matice\Ukol 2 matice\obj\Debug\net8.0\refint\Ukol 2 matice.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 2 matice\Ukol 2 matice\obj\Debug\net8.0\Ukol 2 matice.pdb
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 2 matice\Ukol 2 matice\obj\Debug\net8.0\Ukol 2 matice.genruntimeconfig.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\Ukol 2 matice\Ukol 2 matice\obj\Debug\net8.0\ref\Ukol 2 matice.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 2 matice\Ukol 2 matice\bin\Debug\net8.0\Ukol 2 matice.exe
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 2 matice\Ukol 2 matice\bin\Debug\net8.0\Ukol 2 matice.deps.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 2 matice\Ukol 2 matice\bin\Debug\net8.0\Ukol 2 matice.runtimeconfig.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 2 matice\Ukol 2 matice\bin\Debug\net8.0\Ukol 2 matice.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 2 matice\Ukol 2 matice\bin\Debug\net8.0\Ukol 2 matice.pdb
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 2 matice\Ukol 2 matice\obj\Debug\net8.0\Ukol 2 matice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 2 matice\Ukol 2 matice\obj\Debug\net8.0\Ukol 2 matice.AssemblyInfoInputs.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 2 matice\Ukol 2 matice\obj\Debug\net8.0\Ukol 2 matice.AssemblyInfo.cs
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 2 matice\Ukol 2 matice\obj\Debug\net8.0\Ukol 2 matice.csproj.CoreCompileInputs.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 2 matice\Ukol 2 matice\obj\Debug\net8.0\Ukol 2 matice.sourcelink.json
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 2 matice\Ukol 2 matice\obj\Debug\net8.0\Ukol 2 matice.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 2 matice\Ukol 2 matice\obj\Debug\net8.0\refint\Ukol 2 matice.dll
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 2 matice\Ukol 2 matice\obj\Debug\net8.0\Ukol 2 matice.pdb
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 2 matice\Ukol 2 matice\obj\Debug\net8.0\Ukol 2 matice.genruntimeconfig.cache
+C:\Users\filip\Desktop\programovani\wolf_filip_mnoukani\2.rocnik\Opakovani 1.rocnik\DONE Ukol 2 matice\Ukol 2 matice\obj\Debug\net8.0\ref\Ukol 2 matice.dll

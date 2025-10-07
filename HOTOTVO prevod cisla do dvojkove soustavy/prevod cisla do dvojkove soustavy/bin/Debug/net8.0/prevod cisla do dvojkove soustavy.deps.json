@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "prevod cisla do dvojkove soustavy/1.0.0": {
+        "runtime": {
+          "prevod cisla do dvojkove soustavy.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "prevod cisla do dvojkove soustavy/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
